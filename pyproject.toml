@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py2nwa"
+version = "0.1.0"
+description = "Restricted Python drawing script compiler for NumWorks EADK"
+requires-python = ">=3.9"
+dependencies = ["ziglang", "Pillow", "lz4"]
+
+[project.scripts]
+py2nwa = "py2nwa.cli:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["py2nwa*"]
+
+[tool.setuptools.package-data]
+py2nwa = ["runtime/eadk.h", "assets/*", "examples/hello/*", "examples/snake/*", "simulator/*.py"]

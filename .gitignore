@@ -1,0 +1,5 @@
+__pycache__/
+.py2nwa-build/
+**/.py2nwa-build/
+output/
+*.nwa

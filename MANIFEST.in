@@ -1,0 +1,4 @@
+recursive-include py2nwa/runtime *
+recursive-include py2nwa/assets *
+recursive-include py2nwa/examples *
+recursive-include py2nwa/simulator *.py
